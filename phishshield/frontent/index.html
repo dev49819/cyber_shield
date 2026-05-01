@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PhishShield Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">PhishShield Intelligence Console</p>
+        <h1>Phishing risk report</h1>
+        <p id="scan-summary" class="hero-copy">
+          Review SSL trust, infrastructure hints, phishing indicators, and the overall risk percentage for the latest scanned link.
+        </p>
+      </div>
+      <div class="hero-score">
+        <span class="score-label">Risk Score</span>
+        <strong id="hero-score">0%</strong>
+        <span id="hero-status">Waiting for scan</span>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="basic">Basic Info</button>
+      <button class="tab" data-tab="security">Security</button>
+      <button class="tab" data-tab="infrastructure">Infrastructure</button>
+      <button class="tab" data-tab="content">Sensitive Data</button>
+      <button class="tab" data-tab="phishing">Indicators</button>
+      <button class="tab" data-tab="risk">Risk Score</button>
+      <button class="tab" data-tab="about">About</button>
+    </nav>
+
+    <section class="pages">
+      <div id="basic" class="page active"></div>
+      <div id="security" class="page"></div>
+      <div id="infrastructure" class="page"></div>
+      <div id="content" class="page"></div>
+      <div id="phishing" class="page"></div>
+      <div id="risk" class="page"></div>
+      <div id="about" class="page"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

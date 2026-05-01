@@ -1,0 +1,19 @@
+
+{
+  "manifest_version": 3,
+  "name": "PhishShield",
+  "version": "5.0",
+  "description": "Phishing detection extension with live hover inspection",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["hover.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
